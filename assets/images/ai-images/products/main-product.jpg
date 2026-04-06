@@ -1,0 +1,8 @@
+<!-- This is a placeholder SVG that represents a product image -->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#f0f0f0"/>
+  <rect x="50" y="50" width="500" height="300" rx="20" fill="#3498db"/>
+  <circle cx="300" cy="200" r="100" fill="#ffffff"/>
+  <path d="M260 160 L340 160 L340 240 L260 240 Z" fill="#3498db"/>
+  <text x="300" y="350" font-family="Arial" font-size="24" text-anchor="middle" fill="#333333">Product Image</text>
+</svg>
