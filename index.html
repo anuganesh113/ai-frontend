@@ -536,7 +536,7 @@
           position: relative;
           overflow: hidden;
         }
-        
+
         /* Subtle background glowing orbs */
         #premium-work-process::before {
           content: '';
@@ -549,6 +549,7 @@
           border-radius: 50%;
           z-index: 0;
         }
+
         #premium-work-process::after {
           content: '';
           position: absolute;
@@ -560,7 +561,7 @@
           border-radius: 50%;
           z-index: 0;
         }
-        
+
         .premium-section-title {
           text-align: center;
           max-width: 650px;
@@ -568,7 +569,7 @@
           position: relative;
           z-index: 2;
         }
-        
+
         .premium-section-title .sub-title {
           display: inline-block;
           color: #1A73E8;
@@ -577,11 +578,12 @@
           font-weight: 800;
           letter-spacing: 2px;
           margin-bottom: 12px;
-          background: rgba(26, 115, 232, 0.08); /* Light blue pill background */
+          background: rgba(26, 115, 232, 0.08);
+          /* Light blue pill background */
           padding: 6px 15px;
           border-radius: 30px;
         }
-        
+
         .premium-section-title h2 {
           font-size: 44px;
           font-weight: 800;
@@ -589,7 +591,7 @@
           line-height: 1.25;
           margin-bottom: 0;
         }
-        
+
         .premium-grid-5 {
           display: grid;
           grid-template-columns: repeat(5, 1fr);
@@ -598,27 +600,27 @@
           position: relative;
           z-index: 2;
         }
-        
+
         /* Staggered layout for alternating cards */
         @media (min-width: 1200px) {
           .premium-grid-5 .premium-step-card:nth-child(even) {
             margin-top: 50px;
           }
         }
-        
+
         @media (max-width: 1199px) {
           .premium-grid-5 {
             grid-template-columns: repeat(3, 1fr);
             gap: 30px;
           }
         }
-        
+
         @media (max-width: 991px) {
           .premium-grid-5 {
             grid-template-columns: repeat(2, 1fr);
           }
         }
-        
+
         @media (max-width: 767px) {
           .premium-grid-5 {
             grid-template-columns: 1fr;
@@ -626,7 +628,7 @@
             margin: 0 auto;
           }
         }
-        
+
         .premium-step-card {
           background: rgba(255, 255, 255, 0.65);
           backdrop-filter: blur(15px);
@@ -643,7 +645,7 @@
           z-index: 2;
           overflow: hidden;
         }
-        
+
         .premium-step-card::before {
           content: '';
           position: absolute;
@@ -655,17 +657,17 @@
           opacity: 0;
           transition: opacity 0.4s ease;
         }
-        
+
         .premium-step-card:hover {
           transform: translateY(-12px);
           box-shadow: 0 25px 50px rgba(0, 86, 179, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 1);
           background: rgba(255, 255, 255, 0.95);
         }
-        
+
         .premium-step-card:hover::before {
           opacity: 1;
         }
-        
+
         .premium-icon-wrap {
           width: 80px;
           height: 80px;
@@ -679,7 +681,7 @@
           position: relative;
           transition: all 0.4s ease;
         }
-        
+
         .premium-icon-wrap i {
           font-size: 32px;
           background: linear-gradient(135deg, #1A73E8, #28A745);
@@ -688,12 +690,12 @@
           -webkit-text-fill-color: transparent;
           transition: all 0.4s ease;
         }
-        
+
         .premium-step-card:hover .premium-icon-wrap {
           transform: scale(1.1) rotate(5deg);
           box-shadow: 0 15px 30px rgba(40, 167, 69, 0.2);
         }
-        
+
         .premium-step-badge {
           position: absolute;
           top: -5px;
@@ -709,10 +711,10 @@
           align-items: center;
           justify-content: center;
           border: 3px solid #fff;
-          box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
           font-family: inherit;
         }
-        
+
         .premium-step-title {
           font-size: 22px;
           font-weight: 800;
@@ -720,30 +722,31 @@
           margin-bottom: 15px;
           letter-spacing: -0.2px;
         }
-        
+
         .premium-step-desc {
           font-size: 15px;
           color: #555;
           line-height: 1.6;
           margin: 0;
         }
-        
+
         /* Connecting line behind cards */
         .premium-line-wrapper {
           position: relative;
         }
-        
+
         .premium-line-wrapper::before {
           content: '';
           position: absolute;
-          top: 135px; /* Mid-point of the icons */
+          top: 135px;
+          /* Mid-point of the icons */
           left: 10%;
           width: 80%;
           height: 2px;
           background: linear-gradient(90deg, rgba(26, 115, 232, 0.1), rgba(26, 115, 232, 0.4), rgba(40, 167, 69, 0.4), rgba(40, 167, 69, 0.1));
           z-index: 1;
         }
-        
+
         /* Animated glowing dot along the line */
         .premium-line-wrapper::after {
           content: '';
@@ -758,15 +761,29 @@
           z-index: 1;
           animation: moveDot 8s linear infinite;
         }
-        
+
         @keyframes moveDot {
-          0% { left: 10%; opacity: 0; }
-          10% { opacity: 1; }
-          90% { opacity: 1; }
-          100% { left: 90%; opacity: 0; }
+          0% {
+            left: 10%;
+            opacity: 0;
+          }
+
+          10% {
+            opacity: 1;
+          }
+
+          90% {
+            opacity: 1;
+          }
+
+          100% {
+            left: 90%;
+            opacity: 0;
+          }
         }
-        
+
         @media (max-width: 1199px) {
+
           .premium-line-wrapper::before,
           .premium-line-wrapper::after {
             display: none;
@@ -788,7 +805,8 @@
                 <div class="premium-step-badge">1</div>
               </div>
               <h4 class="premium-step-title">Discover</h4>
-              <p class="premium-step-desc">We start by understanding your business, goals, and audience. This defines what needs to be built and why.</p>
+              <p class="premium-step-desc">We start by understanding your business, goals, and audience. This defines
+                what needs to be built and why.</p>
             </div>
 
             <div class="premium-step-card wow fadeInUp delay-0-2s">
@@ -797,7 +815,8 @@
                 <div class="premium-step-badge">2</div>
               </div>
               <h4 class="premium-step-title">Planning</h4>
-              <p class="premium-step-desc">We map out a structured plan outlining the project scope, detailed timeframe, features, and optimal technology stack.</p>
+              <p class="premium-step-desc">We map out a structured plan outlining the project scope, detailed timeframe,
+                features, and optimal technology stack.</p>
             </div>
 
             <div class="premium-step-card wow fadeInUp delay-0-3s">
@@ -806,7 +825,8 @@
                 <div class="premium-step-badge">3</div>
               </div>
               <h4 class="premium-step-title">Design & Dev</h4>
-              <p class="premium-step-desc">We craft beautiful, user-centric interfaces and translate them into a robust, scalable, and functional application.</p>
+              <p class="premium-step-desc">We craft beautiful, user-centric interfaces and translate them into a robust,
+                scalable, and functional application.</p>
             </div>
 
             <div class="premium-step-card wow fadeInUp delay-0-4s">
@@ -815,7 +835,8 @@
                 <div class="premium-step-badge">4</div>
               </div>
               <h4 class="premium-step-title">Testing</h4>
-              <p class="premium-step-desc">Rigorous QA testing across multiple devices and browsers ensures peak performance, security, and a bug-free experience.</p>
+              <p class="premium-step-desc">Rigorous QA testing across multiple devices and browsers ensures peak
+                performance, security, and a bug-free experience.</p>
             </div>
 
             <div class="premium-step-card wow fadeInUp delay-0-5s">
@@ -824,7 +845,8 @@
                 <div class="premium-step-badge">5</div>
               </div>
               <h4 class="premium-step-title">Deliver</h4>
-              <p class="premium-step-desc">We seamlessly launch the final product and provide ongoing support to scale and continuously optimize your platform.</p>
+              <p class="premium-step-desc">We seamlessly launch the final product and provide ongoing support to scale
+                and continuously optimize your platform.</p>
             </div>
           </div>
         </div>
@@ -1050,50 +1072,52 @@
                           placeholder="Message" required=""></textarea></div>
                     </div>
                     <div class="col-xl-12">
-                      <div class="form-group mb-0"><button type="submit" id="submitBtn" class="theme-btn mt-15 w-100">send
+                      <div class="form-group mb-0"><button type="submit" id="submitBtn"
+                          class="theme-btn mt-15 w-100">send
                           message<i class="fa-solid fa-arrow-right-long"></i></button></div>
-                      <div id="successMessage" style="display: none; padding: 15px; margin-top: 15px; background: rgba(37, 211, 102, 0.1); border: 1px solid #25d366; color: #1ebe57; border-radius: 8px; font-weight: 600; text-align: center;">
+                      <div id="successMessage"
+                        style="display: none; padding: 15px; margin-top: 15px; background: rgba(37, 211, 102, 0.1); border: 1px solid #25d366; color: #1ebe57; border-radius: 8px; font-weight: 600; text-align: center;">
                         <i class="fas fa-check-circle"></i> Your Message has been sent.
                       </div>
                     </div>
                   </div>
                 </form>
                 <script>
-                  document.getElementById('contactForm').addEventListener('submit', function(e) {
+                  document.getElementById('contactForm').addEventListener('submit', function (e) {
                     e.preventDefault();
                     const successMsg = document.getElementById('successMessage');
                     const btn = document.getElementById('submitBtn');
                     const originalText = btn.innerHTML;
-                    
+
                     btn.innerHTML = 'Sending... <i class="fa-solid fa-spinner fa-spin"></i>';
                     btn.disabled = true;
 
                     // Web3Forms Integration
                     const formData = new FormData(this);
-                    
-                    formData.append("access_key", "6407959d-e0af-45a3-acb7-a66bd95d1b82"); 
+
+                    formData.append("access_key", "6407959d-e0af-45a3-acb7-a66bd95d1b82");
 
                     fetch("https://api.web3forms.com/submit", {
                       method: "POST",
                       body: formData
                     })
-                    .then(response => response.json())
-                    .then(data => {
-                      if (data.success) {
-                        btn.innerHTML = 'Sent! <i class="fa-solid fa-check"></i>';
-                        successMsg.style.display = 'block';
-                        this.reset();
-                        
-                        setTimeout(() => {
-                          successMsg.style.display = 'none';
-                          btn.innerHTML = originalText;
-                          btn.disabled = false;
-                        }, 5000);
-                      } else {
-                        throw new Error(data.message);
-                      }
-                    })
-                    .catch(error => {
+                      .then(response => response.json())
+                      .then(data => {
+                        if (data.success) {
+                          btn.innerHTML = 'Sent! <i class="fa-solid fa-check"></i>';
+                          successMsg.style.display = 'block';
+                          this.reset();
+
+                          setTimeout(() => {
+                            successMsg.style.display = 'none';
+                            btn.innerHTML = originalText;
+                            btn.disabled = false;
+                          }, 5000);
+                        } else {
+                          throw new Error(data.message);
+                        }
+                      })
+                      .catch(error => {
                         console.error('Error submitting form:', error);
                         btn.innerHTML = 'Error! <i class="fa-solid fa-times"></i>';
                         btn.disabled = false;
@@ -1101,7 +1125,7 @@
                         setTimeout(() => {
                           btn.innerHTML = originalText;
                         }, 3000);
-                    });
+                      });
                   });
                 </script>
               </div>
@@ -1121,13 +1145,13 @@
                   <div class="contact-info-item">
                     <div class="icon"><i class="fa-solid fa-envelope"></i></div>
                     <div class="content"><span>Email Us</span>
-                      <h5><a href="mailto:support@gmail.com">support@anoopinnovations.com</a></h5>
+                      <h5><a href="mailto:anoopinnovations.com">support@anoopinnovations.com</a></h5>
                     </div>
                   </div>
                   <div class="contact-info-item">
                     <div class="icon"><i class="fa-solid fa-phone"></i></div>
                     <div class="content"><span>Hotline</span>
-                      <h5><a href="calto:+000(123)45688">980-0669910</a></h5>
+                      <h5><a href="callto:+9779800669910">980-0669910</a></h5>
                     </div>
                   </div>
                 </div>
@@ -1155,7 +1179,7 @@
               <div class="hotline wow fadeInRight delay-0-2s">
                 <i class="fas fa-phone"></i>
                 <div class="content">
-                  <span>Hotline</span><br /><a href="callto:+000(123)45688">980-0669910</a>
+                  <span>Hotline</span><br /><a href="callto:+9779800669910">980-0669910</a>
                 </div>
               </div>
             </div>
@@ -1185,6 +1209,8 @@
                     <li><a href="#project-area">Our Projects</a></li>
                     <li><a href="#testimonials-area">Testimonials</a></li>
                     <li><a href="#contact-form-area">Contact us</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-of-service.html">Terms of Service</a></li>
                   </ul>
                 </div>
               </div>
@@ -1570,7 +1596,8 @@
 }
 </script>
   <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/9779800669910" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp">
+  <a href="https://wa.me/9779800669910" class="floating-whatsapp" target="_blank" rel="noopener noreferrer"
+    title="Chat with us on WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
 </body>
